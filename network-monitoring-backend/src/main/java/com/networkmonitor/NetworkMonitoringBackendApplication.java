@@ -8,8 +8,8 @@ public class NetworkMonitoringBackendApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(NetworkMonitoringBackendApplication.class, args);
-        System.out.println("NetworkMonitoringBackendApplication started");
-        System.out.println("NetworkMonitoringBackendApplication started");
+//        System.out.println("NetworkMonitoringBackendApplication started");
+//        System.out.println("NetworkMonitoringBackendApplication started");
     }
 
 }
