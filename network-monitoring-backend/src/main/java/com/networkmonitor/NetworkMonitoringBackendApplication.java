@@ -2,14 +2,16 @@ package com.networkmonitor;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.scheduling.annotation.EnableScheduling;
 
 @SpringBootApplication
+@EnableScheduling
 public class NetworkMonitoringBackendApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(NetworkMonitoringBackendApplication.class, args);
-//        System.out.println("NetworkMonitoringBackendApplication started");
-//        System.out.println("NetworkMonitoringBackendApplication started");
+        SpringApplication.run(
+                NetworkMonitoringBackendApplication.class,
+                args
+        );
     }
-
 }
